@@ -1,11 +1,11 @@
 # Eldhollow T-Pack
 
-Public resource pack hosting for the Eldhollow Minecraft server.
+Combined public resource pack hosting for the Eldhollow Minecraft server (**ItemsAdder** + **ModelEngine** + **ExecutableItems**).
 
 ## `server.properties`
 
 ```properties
-resource-pack=https://github.com/Insidia-LLC/Eldhollow-T-Pack/releases/download/v1.0.0/ExecutableItems_Pack_1_21_4.zip
-resource-pack-sha1=846db02f26a85c4cff67ee7e6eab4bdc59989f00
+resource-pack=https://github.com/Insidia-LLC/Eldhollow-T-Pack/releases/download/v1.1.0/Eldhollow-T-Pack.zip
+resource-pack-sha1=b4fbca238a16b49cd0f28bbf9d205de15c14116c
 require-resource-pack=true
 ```
